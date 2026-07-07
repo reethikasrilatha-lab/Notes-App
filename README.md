@@ -8,7 +8,7 @@ A simple and interactive Notes App built using HTML, CSS, and JavaScript. It all
 
 **View Live Demo**
 
-(Add your GitHub Pages link here)
+https://reethikasrilatha-lab.github.io/Notes-App/
 
 ---
 
@@ -66,7 +66,7 @@ A simple and interactive Notes App built using HTML, CSS, and JavaScript. It all
 
 **Muppu Reethika**
 
-GitHub: https://github.com/your-username
+GitHub: https://github.com/reethikasrilatha-lab
 
 ---
 
